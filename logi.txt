@@ -1,0 +1,13 @@
+
+MYSZ: Kliknięto Lewy Przycisk w: 151, 75
+MYSZ: Kliknięto Lewy Przycisk w: 161, 98
+MYSZ: Kliknięto Prawy Przycisk w: 161, 98
+MYSZ: Kliknięto Lewy Przycisk w: 212, 169
+MYSZ: Kliknięto Prawy Przycisk w: 212, 170
+MYSZ: Kliknięto Lewy Przycisk w: 212, 170
+MYSZ: Kliknięto Prawy Przycisk w: 205, 165
+MYSZ: Kliknięto Lewy Przycisk w: 205, 165
+MYSZ: Kliknięto Scroll w: 276, 226
+MYSZ: Kliknięto Scroll w: 266, 203
+KLAWISZ: 'd' wpisano: 1 razyd
+KLAWISZ: 'd' wpisano: 2 razyd
